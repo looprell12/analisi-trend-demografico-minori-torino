@@ -4,12 +4,15 @@
 
 ![Report Power BI](output/report.png)
 
+![Mappa della variazione dei minori per circoscrizione](output/report_mappa.png)
+
 ## Fonti
 Comune di Torino, [AperTO – open data](https://aperto.comune.torino.it). Residenti al 31/12 per età annuale e circoscrizione:
 - 2018: [PDF ufficiale](https://risorse.comune.torino.it/statistica/dati/2018/pdf/B12018.pdf)
 - 2020: [CSV](https://risorse.comune.torino.it/statistica/dati/2020/csv/B1%20Pop%20per%20eta%20annuale%20e%20circoscrizione.csv)
 - 2023: [PDF ufficiale](https://risorse.comune.torino.it/statistica/dati/2023/pdf/B1%20Pop%20per%20eta%20annuale%20e%20circoscrizione.pdf)
 - Stranieri 2023: [CSV](https://risorse.comune.torino.it/statistica/dati/2023/csv/E4%20Pop%20straniera%20per%20eta%20annuale%20e%20circoscrizione.csv)
+- Confini delle circoscrizioni: [shapefile](http://geoportale.comune.torino.it/geodati/zip/circoscrizioni_geo.zip) (geoportale del Comune, "Azzonamenti Statistici – Circoscrizioni")
 
 ## Risultati
 - I minori calano del **7,8%**, da 127.192 a 117.287 (−9.905).
